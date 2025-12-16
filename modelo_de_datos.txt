@@ -1,0 +1,73 @@
+Patient
+- interger id
+- string first_name
+- string last_name
+- date date_of_birth
+- stringcontact_number
+- string email
+- text address
+- text medical_history
+
+Insurance
+- integer id
+- string provider
+- string policy_number
+- date expiration_date
+
+MedicalRecord
+- integer id
+- date date
+- text diagnosis
+- text treatment
+- date follow_up_date
+
+El Patient tiene un Insurance
+El Patient tiene uno o más MedicalRecord
+
+Doctor
+- integer id
+- string first_name
+- string last_name
+- string qualification
+- string contact_number
+- string email
+- text address
+- text biography
+
+Department
+- integer id
+- string name
+- text description
+
+DoctorAvaliability
+- integer id
+- date start_date
+- date end_date
+- time start_time
+- time end_time
+
+MedicalNote
+- integer id
+- text note
+- date date
+
+
+El Doctor pertenece a un Department
+Doctor tiene un DoctorAvaliability
+Doctor crea MedicalNote
+
+A Patient y Doctor lo junta un Appoinment
+
+Appoinment
+- integer id
+- date appoinment_date
+- time appoinment_time
+- text notes
+- string status
+
+Appoinment incluye MedicalNote
+
+MedicalNote
+- integer id
+- text note
+- date date
